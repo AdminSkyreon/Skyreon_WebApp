@@ -1,43 +1,39 @@
-import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata = {
-  title: "Skyreon | Leading IT & Software Development Company",
-  description: "Skyreon is a premier IT and software solutions provider specializing in custom web development, mobile apps, cloud computing, and enterprise IT services.",
+  title: "Skyreon Homepage v2",
+  description:
+    "Skyreon is a premier IT and software solutions provider specializing in custom web development, mobile apps, cloud computing, and enterprise IT services.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" data-mode="light">
       <head>
-        {/* Google Search Console Verification Meta Tag */}
-        <meta name="google-site-verification" content="d1c3luWDJOdSPxNzjfpDZffw5QXaKng4ulIjUuFVMYg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <meta
+          name="google-site-verification"
+          content="d1c3luWDJOdSPxNzjfpDZffw5QXaKng4ulIjUuFVMYg"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@400;500;600&display=swap"
+        />
       </head>
-      <body className="min-h-full flex flex-col">
-        {/* Google Tag Manager (noscript) */}
+      <body>
         <noscript
           dangerouslySetInnerHTML={{
             __html: `<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53DQXXLZ"
             height="0" width="0" style="display:none;visibility:hidden"></iframe>`,
           }}
         />
-        {/* End Google Tag Manager (noscript) */}
-
-        {/* Google Tag Manager Script using Next.js Script component */}
         <Script
           id="google-tag-manager"
           strategy="afterInteractive"
@@ -49,7 +45,6 @@ export default function RootLayout({ children }) {
             })(window,document,'script','dataLayer','GTM-53DQXXLZ');`,
           }}
         />
-
         {children}
       </body>
     </html>
