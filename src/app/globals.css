@@ -720,9 +720,9 @@ footer>.wrap{position:relative;z-index:1}
 
   /* light/dark colours for the sticky header and its mobile menu */
   :root { --navbar-bg: rgba(18,14,12,0.78); --navbar-shadow: 0 10px 30px rgba(0,0,0,0.35); --navbar-line: rgba(255,255,255,0.08); --menu-bg: #1b1512; }
-  :root[data-mode="light"] { --navbar-bg: rgba(244,249,255,0.94); --navbar-shadow: 0 10px 30px rgba(10,31,61,0.10); --navbar-line: rgba(174,193,214,0.55); --menu-bg: #ffffff; }
+  :root[data-mode="light"] { --navbar-bg: #ffffff; --navbar-shadow: 0 10px 30px rgba(10,31,61,0.10); --navbar-line: rgba(174,193,214,0.55); --menu-bg: #ffffff; }
   .sh-menu-btn { display: none; }
-  .sh-menu-panel { position: absolute; top: 84px; left: 12px; right: 12px; display: grid; padding: 8px; border-radius: 18px; background: var(--menu-bg); border: 1px solid var(--navbar-line); box-shadow: var(--navbar-shadow); font-family: var(--heading); }
+  .sh-menu-panel { position: absolute; top: 84px; left: 12px; right: 12px; display: grid; padding: 8px; border-radius: 18px; background: #ffffff !important; border: 1px solid var(--navbar-line); box-shadow: var(--navbar-shadow); font-family: var(--heading); }
   .sh-menu-panel[hidden] { display: none; }
   .sh-menu-panel a { padding: 14px 16px; border-radius: 12px; font-size: 17px; font-weight: 500; color: var(--text); }
   .sh-menu-panel a:hover, .sh-menu-panel a.sh-active { color: var(--accent); }
@@ -831,7 +831,7 @@ footer>.wrap{position:relative;z-index:1}
 .sv4-p{position:absolute;inset:0;opacity:0;transition:opacity 500ms ease}
 .sv4-p.on{opacity:1;transition:opacity 800ms ease}
 .sv4-img{margin:0;overflow:hidden}
-.sv4-img img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1600ms var(--ease)}
+.sv4-img img{display:block;width:100%;height:100%;object-fit:contain;transform:none;transition:transform 1600ms var(--ease)}
 .sv4-p.on .sv4-img img{transform:none}
 .sv4-info h3{font-size:clamp(28px,2.8vw,42px);font-weight:700;letter-spacing:-.025em;line-height:1.12}
 .sv4-info p{margin-top:14px;font-size:17px;line-height:1.6;max-width:46ch}
@@ -933,7 +933,7 @@ footer>.wrap{position:relative;z-index:1}
 .sh-chev{opacity:.7;transition:transform 250ms ease}
 .sh-dd.open .sh-chev{transform:rotate(180deg)}
 .sh-dd-btn:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:6px}
-.sh-dd-panel{position:absolute;top:calc(100% + 18px);left:50%;width:340px;padding:10px;border-radius:20px;background:#ffffff;border:1px solid var(--navbar-line);box-shadow:0 24px 60px rgba(2,20,50,.18);
+.sh-dd-panel{position:absolute;top:calc(100% + 18px);left:50%;width:340px;padding:10px;border-radius:20px;background:#ffffff !important;border:1px solid var(--navbar-line);box-shadow:0 24px 60px rgba(2,20,50,.18);
   opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:opacity 220ms ease,transform 260ms ease,visibility 0s 260ms;z-index:60}
 .sh-dd-panel::before{content:"";position:absolute;left:0;right:0;top:-20px;height:20px}
 .sh-dd-panel.wide{width:620px}
