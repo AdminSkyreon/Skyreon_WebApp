@@ -968,3 +968,7 @@ footer>.wrap{position:relative;z-index:1}
 .sv4-acts .btn{height:48px}
 .mg-ro{display:inline-flex;margin:-2px 0 6px;padding:3px 9px;border-radius:999px;background:rgba(31,157,107,.12);color:#1F7A52;font-size:11px;font-weight:700}
 @media (max-width:1100px){.sh-dd-panel.wide{width:540px}}
+
+.dd-item[aria-current="page"]{background:rgba(10,134,216,.12) !important;color:#0A6CB4 !important;font-weight:600 !important}
+
+.sh-link[aria-current="page"],.sh-dd-btn[aria-current="page"]{color:#0A6CB4 !important;font-weight:600 !important}

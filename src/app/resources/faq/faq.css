@@ -1229,3 +1229,7 @@ body{background:#fff}
   .fq-help{order:2}
 }
 
+
+.dd-item[aria-current="page"]{background:rgba(10,134,216,.12) !important;color:#0A6CB4 !important;font-weight:600 !important}
+
+.sh-link[aria-current="page"],.sh-dd-btn[aria-current="page"]{color:#0A6CB4 !important;font-weight:600 !important}

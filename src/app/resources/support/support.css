@@ -1289,3 +1289,7 @@ body{background:#fff}
 }
 @media (prefers-reduced-motion:reduce){.sp-hub .ln,.sp-n,.sp-core::after,.env,.sc-map .pl,.sp-urg-art *,[data-status].open i{animation:none!important}.sp-urg-art .b{opacity:1}}
 
+
+.dd-item[aria-current="page"]{background:rgba(10,134,216,.12) !important;color:#0A6CB4 !important;font-weight:600 !important}
+
+.sh-link[aria-current="page"],.sh-dd-btn[aria-current="page"]{color:#0A6CB4 !important;font-weight:600 !important}
