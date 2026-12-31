@@ -836,3 +836,8 @@ em.ok{background:rgba(46,158,107,.12);color:#1F7A52}em.due{background:rgba(239,1
 
 .fcta .fcta-globe{position:relative !important;top:0 !important;transform:none !important;display:grid !important;place-items:center !important;align-self:center !important}
 .fcta .fcta-globe canvas{position:relative !important;top:0 !important;left:0 !important;transform:none !important;margin:0 auto !important}
+
+.sh-header{z-index:9999 !important}
+.sh-dd{opacity:1 !important}
+.sh-dd-panel{background:#FFFFFF !important;background-color:#FFFFFF !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;z-index:9999 !important}
+.sh-dd.open .sh-dd-panel{opacity:1 !important}

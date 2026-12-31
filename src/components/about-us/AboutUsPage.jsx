@@ -49,8 +49,8 @@ $$('[data-rv]').forEach((el,i)=>{ if(el.getBoundingClientRect().top>innerHeight*
 /* ---------- slow auto-advance: pauses on hover/focus and when off-screen ---------- */
 function autoCycle(area,count,ms,onSet,onTick){ let i=0,el=0,hold=false,vis=false,last=performance.now();
   const set=k=>{i=((k%count)+count)%count; el=0; onSet(i)};
-  area.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hold=true}); area.addEventListener('pointerleave',()=>hold=false);
-  area.addEventListener('focusin',()=>hold=true); area.addEventListener('focusout',()=>hold=false);
+  area.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hold=false}); area.addEventListener('pointerleave',()=>hold=false);
+  area.addEventListener('focusin',()=>hold=false); area.addEventListener('focusout',()=>hold=false);
   new IntersectionObserver(es=>vis=es[0].isIntersecting,{threshold:.3}).observe(area);
   (function t(now){ const dt=now-last; last=now; if(!RM&&!hold&&vis){ el+=dt; if(el>=ms) set(i+1) } onTick&&onTick(i,RM?0:clamp(el/ms,0,1)); requestAnimationFrame(t) })(last);
   set(0); return {set}; }
@@ -68,7 +68,7 @@ function tour(area,count,ms,onSet){ const st=$('[data-cyst]',area), btn=$('.cy-b
   const label=()=>{ const t=user?'Paused':hov?'Paused while you look':'Auto-playing'; if(t!==shown){shown=t; lb.textContent=t}
     st.classList.toggle('user',user); st.classList.toggle('hold',hov&&!user);
     btn.setAttribute('aria-pressed',user); btn.setAttribute('aria-label',(user?'Play ':'Pause ')+btn.getAttribute('aria-label').replace(/^(Play|Pause) /,'')) };
-  area.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hov=true;label()}}); area.addEventListener('pointerleave',()=>{hov=false;label()});
+  area.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hov=false;label()}}); area.addEventListener('pointerleave',()=>{hov=false;label()});
   btn.addEventListener('click',()=>{user=!user;label()});
   new IntersectionObserver(es=>vis=es[0].isIntersecting,{threshold:.3}).observe(area);
   (function t(now){ const dt=now-last; last=now; if(!user&&!hov&&vis){ el+=dt; if(el>=ms) set(i+1) }

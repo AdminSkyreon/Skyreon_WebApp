@@ -1,3 +1,4 @@
+
 /* Skyreon homepage v2: Hero · Company Introduction · Our Expertise · Our Work · Industries · Testimonials · Let's Connect · Footer */
 :root{
   color-scheme: light;
@@ -83,8 +84,9 @@ p{margin:0}
 .who-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"h p";column-gap:clamp(32px,6vw,96px);row-gap:16px;align-items:start}
 .who-eb{grid-area:eb}.who-intro .h2{grid-area:h}.who-intro .statement{grid-area:p;padding-top:.3em;max-width:34em}
 .statement{font-size:clamp(18px,1.6vw,23px);font-weight:500;letter-spacing:-.015em;line-height:1.45;color:var(--text-1)}
-.statement mark{color:inherit;padding:0 .06em;border-radius:3px;background:linear-gradient(100deg,rgba(239,164,94,.5),rgba(243,174,108,.28)) no-repeat 0 88%/0% 36%;transition:background-size 1100ms var(--ease)}
-.statement.in mark{background-size:100% 36%}
+.statement mark{color:inherit;font-weight:700;padding:0 .12em;margin:0 -.04em;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 58%,rgba(239,164,94,.55) 58%,rgba(239,164,94,.55) 92%,transparent 92%) no-repeat 0 0/0% 100%,linear-gradient(var(--orange),var(--orange)) no-repeat 0 94%/0% 2px;transition:background-size 1100ms var(--ease)}
+.statement.in mark{background-size:100% 100%,100% 2px}
+@media (prefers-reduced-motion:reduce){.statement mark{background-size:100% 100%,100% 2px;transition:none}}
 .hl-or{background:linear-gradient(90deg,var(--orange-ink),var(--orange) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.06em}
 .statement.in mark:nth-of-type(2){transition-delay:220ms}.statement.in mark:nth-of-type(3){transition-delay:440ms}
 .stack-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;margin-top:clamp(56px,8vw,112px)}
@@ -125,6 +127,8 @@ p{margin:0}
 .topo text{font:600 12px var(--font);fill:var(--ink)}
 .topo .ln{fill:none;stroke:#A9C3E2;stroke-width:1.5}
 .topo .hub{fill:var(--azure);stroke:none}.topo .hubt{fill:#fff}
+.topo2 rect{fill:#fff;stroke:var(--border);stroke-width:1.2}.topo2 .out{fill:#FFF5EC;stroke:rgba(239,164,94,.55)}.topo2 .ei,.topo2 .oi{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.topo2 .ei{stroke:var(--azure)}.topo2 .oi{stroke:var(--orange-ink)}.topo2 .fl{fill:none;stroke:var(--azure);stroke-width:2;stroke-dasharray:4 10;animation:topoFl 1.6s linear infinite}@keyframes topoFl{to{stroke-dashoffset:-28}}@media (prefers-reduced-motion:reduce){.topo2 .fl{animation:none}}
+
 .more{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--azure)}
 .more span{transition:transform var(--d2) var(--ease)}
 .more:hover span{transform:translateX(4px)}
@@ -657,7 +661,7 @@ footer>.wrap{position:relative;z-index:1}
   .sh-ov-vig { background: radial-gradient(ellipse at 55% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%); }
 
   /* Nav */
-  .sh-header { position: fixed; top: 0; left: 0; right: 0; z-index: 9999; color: var(--text); border-bottom: 1px solid transparent; transition: background-color .35s ease, box-shadow .35s ease, border-color .35s ease, color .35s ease; }
+  .sh-header { position: fixed; top: 0; left: 0; right: 0; z-index: 60; color: var(--text); border-bottom: 1px solid transparent; transition: background-color .35s ease, box-shadow .35s ease, border-color .35s ease, color .35s ease; }
   .sh-header.sh-scrolled { background: var(--navbar-bg); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); box-shadow: var(--navbar-shadow); border-bottom-color: var(--navbar-line); }
   .sh-nav { position: relative; height: 84px; max-width: 1760px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 96px); display: flex; align-items: center; justify-content: space-between; gap: 24px; font-family: var(--heading); }
   .sh-logo img { height: 38px; width: auto; }
@@ -933,12 +937,12 @@ footer>.wrap{position:relative;z-index:1}
 .sh-chev{opacity:.7;transition:transform 250ms ease}
 .sh-dd.open .sh-chev{transform:rotate(180deg)}
 .sh-dd-btn:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:6px}
-.sh-dd-panel{position:absolute;top:calc(100% + 18px);left:50%;width:340px;padding:10px;border-radius:20px;background:#FFFFFF !important;background-color:#FFFFFF !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border:1px solid rgba(2,20,50,.08);box-shadow:0 24px 60px rgba(2,20,50,.18);
-  opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:opacity 220ms ease,transform 260ms ease,visibility 0s 260ms;z-index:9999}
+.sh-dd-panel{position:absolute;top:calc(100% + 18px);left:50%;width:340px;padding:10px;border-radius:20px;background:#ffffff !important;border:1px solid var(--navbar-line);box-shadow:0 24px 60px rgba(2,20,50,.18);
+  opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:opacity 220ms ease,transform 260ms ease,visibility 0s 260ms;z-index:60}
 .sh-dd-panel::before{content:"";position:absolute;left:0;right:0;top:-20px;height:20px}
 .sh-dd-panel.wide{width:620px}
 .sh-dd-panel.wide .dd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.sh-dd.open .sh-dd-panel{opacity:1 !important;visibility:visible;transform:translate(-50%,0);transition:opacity 220ms ease,transform 260ms ease,visibility 0s}
+.sh-dd.open .sh-dd-panel{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity 220ms ease,transform 260ms ease,visibility 0s}
 .dd-grid{display:grid;gap:2px}
 .dd-item{display:flex;align-items:flex-start;gap:12px;padding:12px;border-radius:14px;color:var(--text);font-family:var(--body,inherit);transition:background-color 200ms}
 .dd-item:hover,.dd-item:focus-visible{background:rgba(10,134,216,.08);outline:none}
@@ -969,6 +973,9 @@ footer>.wrap{position:relative;z-index:1}
 .mg-ro{display:inline-flex;margin:-2px 0 6px;padding:3px 9px;border-radius:999px;background:rgba(31,157,107,.12);color:#1F7A52;font-size:11px;font-weight:700}
 @media (max-width:1100px){.sh-dd-panel.wide{width:540px}}
 
+.sh-header{z-index:9999 !important}
+.sh-dd{opacity:1 !important}
+.sh-dd-panel{background:#FFFFFF !important;background-color:#FFFFFF !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;z-index:9999 !important}
+.sh-dd.open .sh-dd-panel{opacity:1 !important}
 .dd-item[aria-current="page"]{background:rgba(10,134,216,.12) !important;color:#0A6CB4 !important;font-weight:600 !important}
-
 .sh-link[aria-current="page"],.sh-dd-btn[aria-current="page"]{color:#0A6CB4 !important;font-weight:600 !important}

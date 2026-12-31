@@ -1,7 +1,7 @@
 import AiSolutionsService from "@/components/service/AiSolutionsService";
 
 export const metadata = {
-  title: "AI-Powered Solutions · Skyreon",
+  title: "AI-Powered Business Solutions · Skyreon",
 };
 
 export default function Page() {

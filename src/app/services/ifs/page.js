@@ -1,9 +1,12 @@
-import IfsService from "@/components/service/IfsService";
+import IfsService from '@/components/service/IfsService';
+import './ifs.css';
 
 export const metadata = {
-  title: "Industrial & Financial Systems · Skyreon",
+  title: 'IFS ERP Consulting and Implementation · Skyreon',
+  description: 'IFS ERP and IFS Cloud consulting, implementation, integration, and support.',
 };
 
-export default function Page() {
+export default function IfsPage() {
   return <IfsService />;
 }
+
